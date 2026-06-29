@@ -27,7 +27,8 @@ How it fits together, with a live delegation-chain visualizer:
   simulation with Telegram signals.
 - **tax-autofill** — fills a 1040 workbook from tax document scans, human
   review gates included.
-- **[Arcade Run](https://griffithee.github.io/game.html)** — a Galaga-style
-  shooter in vanilla JS, built and playtested through agent handoffs.
+- **[Evolution Arena](https://griffithee.github.io/game.html)** — 40 neural-net
+  agents learning via genetic algorithm in vanilla JS. Prior Galaga build archived
+  at [galaga.html](https://griffithee.github.io/galaga.html).
 
 The common thread: agents handle logistics, I handle judgment.
