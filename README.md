@@ -21,14 +21,16 @@ How it fits together, with a live delegation-chain visualizer:
 ## Built with it
 
 - **SaveWisdom** — daily reflection coach over Telegram. Running in production.
-- ***The Discipline of Enough*** — a book in progress. Daily story-capture
-  prompts delivered by an agent, raw material first, craft later.
-- **A quant trading system** — rule-based stacks, backtests, hourly paper
-  simulation with Telegram signals.
+- ***No Longer Average*** — published short book (working title was
+  "The Discipline of Enough"). Writing loop closed.
+- **A quant trading system** — Wheel primary; trend stacks shelved after
+  post-cost backtests. Paper sim and journaling.
 - **tax-autofill** — fills a 1040 workbook from tax document scans, human
-  review gates included.
+  review gates included. Seasonal prototype.
 - **[Evolution Arena](https://griffithee.github.io/game.html)** — 40 neural-net
   agents learning via genetic algorithm in vanilla JS. Prior Galaga build archived
   at [galaga.html](https://griffithee.github.io/galaga.html).
 
 The common thread: agents handle logistics, I handle judgment.
+
+Public GitHub is intentionally thin. The live systems are private by design.
