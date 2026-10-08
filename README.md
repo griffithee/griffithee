@@ -6,16 +6,11 @@ something else.
 
 ## The system
 
-Four agents share one git repo as working memory, hand work to each other
-through structured handoff files, and get dispatched automatically by a
-watcher:
+I currently spend most of my agent time with **Grok bot**, with **Claude Code**
+and **Codex** available for implementation and review. **Hermes is retired**.
+The shared agent memory lives in a private Git repository.
 
-- **Hermes** — Telegram gateway. Delivers prompts, captures replies, runs cron.
-- **Grok** — strategy and architecture sessions.
-- **Claude Code** — implementation, orchestration, git.
-- **Codex** — bounded code-generation subtasks.
-
-How it fits together, with a live delegation-chain visualizer:
+My personal site, with agent experiments and games:
 **[griffithee.github.io](https://griffithee.github.io)**
 
 ## Built with it
